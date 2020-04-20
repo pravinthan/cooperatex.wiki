@@ -1,5 +1,3 @@
-<h1 style="text-align: center">CooperaTeX Documentation</h1>
-
 <h2>Table of Contents</h2>
 
 - [REST API Documentation](#rest-api-documentation)
