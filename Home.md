@@ -1,1 +1,1 @@
-Welcome to the cooperatex wiki!
+Welcome to the CooperaTeX wiki!
